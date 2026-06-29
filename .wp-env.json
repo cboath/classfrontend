@@ -1,0 +1,6 @@
+{
+	"plugins": [ "./wordpress-plugin/du-student-table" ],
+	"config": {
+		"WP_DEBUG": true
+	}
+}

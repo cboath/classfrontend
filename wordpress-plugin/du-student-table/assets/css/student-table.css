@@ -1,0 +1,71 @@
+.du-student-table-app {
+	font-family: "Roboto", "Helvetica", "Arial", sans-serif;
+	text-align: center;
+}
+
+.du-student-table-appbar {
+	position: relative;
+	min-height: 48px;
+	background-color: #404040;
+	color: #fff;
+	display: flex;
+	align-items: center;
+	justify-content: flex-start;
+	padding: 0 16px;
+}
+
+.du-student-table-appbar h1 {
+	font-size: 2rem;
+	font-weight: 400;
+	margin: 8px 0;
+}
+
+.du-student-table-card {
+	width: 1080px;
+	max-width: 100%;
+	margin: 20px auto 0;
+	background: #fff;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+	border-radius: 4px;
+	overflow: hidden;
+	text-align: left;
+}
+
+.du-student-table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.du-student-table th,
+.du-student-table td {
+	text-align: left;
+	padding: 16px;
+	font-size: larger;
+	border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.du-student-table th {
+	font-weight: 800;
+}
+
+.du-student-table-loading {
+	height: 4px;
+	background: rgba(25, 118, 210, 0.2);
+	overflow: hidden;
+}
+
+.du-student-table-progress {
+	height: 100%;
+	width: 30%;
+	background: #1976d2;
+	animation: du-student-table-indeterminate 1.2s infinite ease-in-out;
+}
+
+@keyframes du-student-table-indeterminate {
+	0% {
+		transform: translateX(-100%);
+	}
+	100% {
+		transform: translateX(350%);
+	}
+}
